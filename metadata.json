@@ -1,0 +1,5 @@
+{
+  "name": "PathoPro — Pathology MCQ Engine",
+  "description": "A high-yield, gamified pathology MCQ engine for medical students. Works offline with a built-in question bank and online with AI-powered standard question bank integration.",
+  "requestFramePermissions": []
+}
